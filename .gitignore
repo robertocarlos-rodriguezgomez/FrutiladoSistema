@@ -1,0 +1,24 @@
+# Archivos compilados de Java
+target/
+bin/
+out/
+*.class
+
+# Configuracion local de Maven
+.mvn/wrapper/maven-wrapper.jar
+
+# Archivos de Visual Studio Code
+.vscode/
+
+# Archivos de sistema operativo
+.DS_Store
+Thumbs.db
+
+# Logs y archivos temporales
+*.log
+*.tmp
+*.bak
+
+# Credenciales o configuraciones locales
+*.env
+application-local.properties
